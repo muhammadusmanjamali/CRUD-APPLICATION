@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student CRUD App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="header">
+      <div>
+        <p class="eyebrow">MongoDB Atlas + Express</p>
+        <h1>Student CRUD App</h1>
+      </div>
+    </section>
+
+    <section class="layout">
+      <form id="studentForm" class="panel">
+        <h2 id="formTitle">Add Student</h2>
+
+        <input type="hidden" id="studentId">
+
+        <label>
+          Name
+          <input type="text" id="name" placeholder="Enter student name" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" placeholder="Enter student email" required>
+        </label>
+
+        <label>
+          Course
+          <input type="text" id="course" placeholder="Enter course name" required>
+        </label>
+
+        <div class="actions">
+          <button type="submit" id="submitBtn">Add Student</button>
+          <button type="button" id="cancelBtn" class="secondary">Cancel</button>
+        </div>
+      </form>
+
+      <section class="panel">
+        <div class="listHeader">
+          <h2>Students</h2>
+          <button type="button" id="refreshBtn" class="secondary">Refresh</button>
+        </div>
+
+        <p id="message" class="message"></p>
+        <div id="studentList" class="studentList"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
